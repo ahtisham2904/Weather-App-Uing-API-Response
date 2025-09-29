@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Weather App</title>
+</head>
+<body>
+    <div id="main">
+        <div id="Left" >
+            <div id="Search">
+                <i class="fa-solid fa-magnifying-glass-location"></i><input type="text" name="city" id="citySearch" placeholder="Search for places...">
+            </div>
+            <div id="image">
+                <img src="Resources/Clouds.jpeg" alt="">
+            </div>
+            <div id="temp">
+                <h1></h1>
+            </div>
+            <div id="line"></div>
+            <div id="condition">
+                <i class="fa-solid fa-cloud"></i><h1>Condition</h1>
+            </div>
+            <div id="rain">
+                <i class="fa-solid fa-cloud-rain"></i><h1></h1>
+            </div>
+            <div id="CityImage">
+                <h1>City</h1>
+            </div>
+        </div>
+        <div id="Right">
+            <h1 id="h1"></h1>
+            <div id="boxes1">
+                <div id="Humidity" class="box">
+                    <h1>Humidity</h1>
+                    <i class="fa-solid fa-droplet"></i>
+                    <p></p>
+                </div>
+                <div id="Pressure" class="box">
+                    <h1>Pressure</h1>
+                    <i class="fa-solid fa-truck-ramp-box"></i>
+                    <p></p>
+                </div>
+                <div id="SeaLevel" class="box">
+                    <h1>Sea-Level</h1>
+                    <i class="fa-solid fa-turn-up"></i>
+                    <p></p>
+                </div>
+            </div>
+            <div id="boxes2">
+                <div id="windSpeed" class="box">
+                    <h1>Wind Speed</h1>  
+                    <i class="fa-solid fa-gauge"></i>  
+                    <p></p>
+                </div>
+                <div id="windDirection" class="box">
+                    <h1>Direction</h1>
+                    <i class="fa-solid fa-compass"></i>
+                    <p></p>
+                </div>
+                <div id="Gust" class="box">
+                    <h1>Wind Gust</h1>
+                    <i class="fa-solid fa-bolt"></i>
+                    <p></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>

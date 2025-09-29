@@ -1,0 +1,203 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(53, 49, 49);
+}
+#main{
+    max-width: 1500px;
+    width: 95vw;
+    height: auto;
+    margin: 2.5vh auto;
+    background: white;
+    border-radius: 20px;
+    background-color: transparent;
+    box-shadow: 5px 5px 5px 5px white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+#Left{
+    width: 30%;
+    padding: 10px 20px;
+    height: 98%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(41, 37, 37);
+    border-radius: 15px;
+}
+#Left #Search{
+    background-color: rgb(47, 46, 46);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+}
+#Left #Search i{
+    color: white;
+    margin-left: 10px;
+    font-size: 20px;
+}
+::placeholder {
+    color: white;
+}
+#Left #Search input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: rgb(239, 235, 235);
+    width: 100%;
+    height: 40px;
+    margin: auto;
+    border-radius: 10px;
+    padding-left: 10px;
+    font-size: 20px;
+}
+#Left #image{
+    width: 95%;
+}
+#Left #image img{
+    margin-top: 10px;
+    width: 100%;
+    height: 120px;
+    border-radius: 10px;
+}
+#Left #temp{
+    color: aliceblue;
+    font-family: 'Roboto', sans-serif;;
+    height: 100px;
+    width: 95%;
+    font-size: 2rem;
+}
+#line{
+    width: 95%;
+    height: 1px;
+    background-color: rgb(11, 11, 11);
+    box-shadow: 2px 2px 5px 1px white;
+    margin-bottom: 10px;
+}
+#Left #condition{
+    width: 95%;
+    color: beige;
+    margin: 10px 0px;
+    display: flex;
+
+}
+#Left #condition i{
+    font-size: 30px;
+    margin-right: 10px;
+    color: white;
+}
+#Left #rain{
+    width: 95%;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+#Left #rain i{
+    font-size: 30px;
+    margin-right: 10px;
+    color: skyblue;
+}
+#Left #CityImage {
+    background-image: url("Resources/CityImg.jpeg");
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    background-position: center;
+    width: 95%;
+    height: 100px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-family: 'Courier New', Courier, monospace;
+    transition: all 3s ease;
+}
+
+#Left #CityImage:hover {
+    background-size: 120% auto;
+    background-position: top left;
+}
+
+#Right{
+    width: 68%;
+    padding: 10px 20px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(41, 37, 37);
+    border-radius: 15px;
+}
+#Right #h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    width: 100%;
+    height: auto;
+    color: aliceblue;
+    padding: 10px;
+    background-color: rgb(50, 47, 47);
+    font-size: 80px;
+    margin-bottom: 10px;
+}
+#boxes1{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+#boxes2{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.box{
+    width: 33%;
+    height: 150px;
+    background-color: rgb(27, 23, 23);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    color: wheat;
+    font-size: 90%;
+    transition : all 2s ease;
+}
+.box i{
+    color: white;
+    font-size: 50px;
+    margin: 10px 0px;
+}
+.box p{
+    color: white;
+    font-size: 20px;
+}
+.box:hover{
+    transform: scale(1.1);
+}
+@media (max-width:1050px) {
+    #Right{
+        display: none;
+    }
+    #Left{
+        padding: 20px 30px;
+        width: 95%;
+        margin: auto;
+    }
+    #image{
+        width: 100%;
+    }
+}
